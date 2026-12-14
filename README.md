@@ -1,8 +1,10 @@
 # AOS Community Edition
 
+[![Tests](https://github.com/MertSGI/AOS-Community/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/MertSGI/AOS-Community/actions/workflows/ci.yml) [![License: Apache-2.0](https://img.shields.io/badge/License-Apache--2.0-blue.svg)](LICENSE) [![Python 3.12+](https://img.shields.io/badge/python-3.12%2B-blue.svg)](https://www.python.org/)
+
 AOS (Agent Operating System) Community Edition is a Python toolkit for coordinating AI-assisted development work without confusing an agent's claim with permission or verified evidence.
 
-**Early, offline-first version 0.1.0.** This is a selected, independent subset of AOS, not a copy of its private full platform. It does not contain provider execution adapters, private project data, deployment automation, or hosted services.
+**Early, offline-first version 0.1.0.** It provides standalone governance and coordination primitives, without provider execution adapters, deployment automation, or hosted services.
 
 ## What you can build
 
@@ -25,6 +27,10 @@ python -m aos_community demo
 ```
 
 The demo registers a fictional worker, acquires a real in-memory lease, checks a sample changed-path list, records an observation, releases the lease, and marks the review complete. The release step remains a separate human decision. It makes no network calls or Git changes. The example's review result is not real repository verification.
+
+## Examples and roadmap
+
+See [runnable local examples](examples/README.md), the [release changelog](CHANGELOG.md), and the [roadmap](ROADMAP.md). Looking for a contribution? Browse the [open issues](https://github.com/MertSGI/AOS-Community/issues).
 
 ## Integrate
 

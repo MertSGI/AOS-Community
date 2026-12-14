@@ -11,6 +11,20 @@ requires-python = ">=3.12"
 dependencies = []
 license = "Apache-2.0"
 license-files = ["LICENSE", "NOTICE"]
+keywords = ["ai-agents", "orchestration", "sqlite", "developer-tools", "governance"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+]
+
+[project.urls]
+Homepage = "https://github.com/MertSGI/AOS-Community"
+Repository = "https://github.com/MertSGI/AOS-Community"
+Issues = "https://github.com/MertSGI/AOS-Community/issues"
+Changelog = "https://github.com/MertSGI/AOS-Community/blob/main/CHANGELOG.md"
 
 [project.optional-dependencies]
 dev = ["pytest>=8,<10"]
